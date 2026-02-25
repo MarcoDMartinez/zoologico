@@ -7,11 +7,12 @@ public class Animales {
 
         this.nombre = nombre;
         this.edad = edad;
-        
+
     }
 
     public void hacerSonido(){
 
         System.out.println("El animal hace un sonido.");
+        
     }
 }
