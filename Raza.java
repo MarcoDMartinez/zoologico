@@ -14,6 +14,7 @@ public class Raza extends Animales{
 
         System.out.println("Nomrbre: "+ this.nombre);
         System.out.println("Edad: "+ this.edad);
+        System.out.println("Raza: "+ this.raza);
         System.out.println("El animal hace un sonido.");
         
          }
